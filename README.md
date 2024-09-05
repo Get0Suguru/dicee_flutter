@@ -1,16 +1,46 @@
-# dicee_flutter
+# Dicee Flutter App
 
-Your go to digital dice
+Welcome to my Dicee app built with Flutter! 🎲  
+This is a simple, fun app where you can roll two dice by tapping on them. Each tap generates a new random number for both dice, just like rolling real dice.
+
+## Features
+
+- Beautiful purple-themed UI
+- Two interactive dice
+- Random dice face on every tap
+- Responsive layout
+
+## Screenshots
+
+Here’s how the app looks in action:
+
+### Main Screen
+
+![Dicee Main Screen](screenshots/show_1.png)
+
+### After Rolling
+
+![Dicee After Rolling](screenshots/show_2.png)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To run this app on your device:
 
-A few resources to get you started if this is your first Flutter project:
+1. Clone this repository.
+2. Make sure you have [Flutter](https://flutter.dev/docs/get-started/install) installed.
+3. Run `flutter pub get` to fetch dependencies.
+4. Use `flutter run` to launch the app.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Assets
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Dice images are stored in the `images` folder.  
+Screenshots are available in the `screenshots` folder.
+
+## About
+
+This project is a part of my Flutter learning journey.  
+Feel free to fork, play around, and suggest improvements!
+
+---
+
+Happy coding! 🚀
